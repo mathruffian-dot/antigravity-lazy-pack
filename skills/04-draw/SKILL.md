@@ -10,7 +10,7 @@ description: AntiGravity 生圖指引。說「生圖」「畫圖」「產生圖�
 | 路線 | 說明 |
 |------|------|
 | A：內建生圖 | 直接用自然語言產圖，不需 API Key |
-| B：API 路線 | 需 `OPENAI_API_KEY`，參考 OpenCode 懶人包 #08 |
+| B：API 路線 | 需 `OPENAI_API_KEY`，參考 https://github.com/mathruffian-dot/opencode-draw-free |
 
 ## 建議提示格式
 
